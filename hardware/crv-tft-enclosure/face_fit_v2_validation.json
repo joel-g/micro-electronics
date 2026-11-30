@@ -1,0 +1,63 @@
+{
+  "watertight": true,
+  "connected_solids": 1,
+  "outer_dimensions_mm": [
+    91,
+    56,
+    5.9
+  ],
+  "viewing_opening_mm": [
+    60,
+    46
+  ],
+  "insets_from_glass_corrected_view_mm": {
+    "left": 2,
+    "right": 7,
+    "top": 2,
+    "bottom": 2
+  },
+  "standoff_height_mm": 4.3,
+  "standoff_diameter_mm": 6.2,
+  "face_thickness_mm": 1.6,
+  "glass_axial_clearance_mm": 0.3,
+  "hole_diameter_mm": 3.4,
+  "hole_centers_legacy_coordinates_mm": [
+    [
+      6.5,
+      2.5
+    ],
+    [
+      82.5,
+      2.5
+    ],
+    [
+      6.5,
+      46.5
+    ],
+    [
+      82.5,
+      46.5
+    ]
+  ],
+  "hole_centers_corrected_view_mm": [
+    [
+      78.5,
+      47.5
+    ],
+    [
+      2.5,
+      47.5
+    ],
+    [
+      78.5,
+      3.5
+    ],
+    [
+      2.5,
+      3.5
+    ]
+  ],
+  "v1_hole_geometry_matches": true,
+  "glass_intersection_mm3": 0,
+  "physical_fit_verified": false
+}

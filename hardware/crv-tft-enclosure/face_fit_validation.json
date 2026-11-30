@@ -1,0 +1,40 @@
+{
+  "watertight": true,
+  "connected_solids": 1,
+  "outer_dimensions_mm": [
+    91,
+    56,
+    2.4
+  ],
+  "glass_aperture_mm": [
+    69.6,
+    50.6
+  ],
+  "glass_clearance_per_side_mm": 0.3,
+  "hole_diameter_mm": 3.4,
+  "hole_centers_from_pcb_upper_left_mm": [
+    [
+      6.5,
+      2.5
+    ],
+    [
+      82.5,
+      2.5
+    ],
+    [
+      6.5,
+      46.5
+    ],
+    [
+      82.5,
+      46.5
+    ]
+  ],
+  "print_coordinate_offset_mm": [
+    3,
+    3,
+    0
+  ],
+  "glass_intersection_mm3": 0,
+  "physical_fit_verified": false
+}

@@ -1,0 +1,25 @@
+{
+  "watertight": true,
+  "positive_volume": true,
+  "connected_solids": 1,
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    [
+      58.0,
+      60.5,
+      32.713135049875504
+    ]
+  ],
+  "volume_mm3": 19684.375620517178,
+  "physical_fit_verified": false,
+  "amps_pattern_mm": [
+    38,
+    30
+  ],
+  "nut_insertion_paths_clear": true,
+  "reference_geometry": "independent analytic reconstruction; face and ear outlines simplified"
+}

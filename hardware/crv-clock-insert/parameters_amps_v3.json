@@ -1,0 +1,31 @@
+{
+  "face_angle_deg": 21.154,
+  "face_center_v": 19.37,
+  "face_plane_distance": 35.22,
+  "face_width": 52,
+  "face_height": 38,
+  "face_radius": 6,
+  "opening_width": 38,
+  "opening_height": 26,
+  "front_pitch_x": 38,
+  "front_pitch_y": 30,
+  "front_hole_diameter": 3.4,
+  "rear_mounts": [
+    [
+      5,
+      55.5,
+      -6,
+      -3.5
+    ],
+    [
+      53,
+      5,
+      12,
+      15
+    ]
+  ],
+  "nut_across_flats": 5.8,
+  "nut_pocket_depth": 2.7,
+  "nut_pocket_front_depth": 2.1,
+  "bolt_path_check_depth": 30
+}

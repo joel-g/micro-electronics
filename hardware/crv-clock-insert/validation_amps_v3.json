@@ -1,0 +1,60 @@
+{
+  "watertight": true,
+  "positive_volume": true,
+  "connected_solids": 1,
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    [
+      58.0,
+      60.5,
+      32.713135049875504
+    ]
+  ],
+  "volume_mm3": 19662.945037810547,
+  "physical_fit_verified": false,
+  "amps_pattern_mm": [
+    38,
+    30
+  ],
+  "nut_insertion_paths_clear": true,
+  "bolt_path_checks": [
+    {
+      "u_mm": -19.0,
+      "v_mm": -15.0,
+      "shaft_depth_mm": 30,
+      "intersection_mm3": 0.0,
+      "v2_intersection_mm3": 0.0,
+      "exported_v3_intersection_mm3": 0.0
+    },
+    {
+      "u_mm": -19.0,
+      "v_mm": 15.0,
+      "shaft_depth_mm": 30,
+      "intersection_mm3": 0.0,
+      "v2_intersection_mm3": 0.0,
+      "exported_v3_intersection_mm3": 0.0
+    },
+    {
+      "u_mm": 19.0,
+      "v_mm": -15.0,
+      "shaft_depth_mm": 30,
+      "intersection_mm3": 0.0,
+      "v2_intersection_mm3": 18.16344853235336,
+      "exported_v3_intersection_mm3": 0.0
+    },
+    {
+      "u_mm": 19.0,
+      "v_mm": 15.0,
+      "shaft_depth_mm": 30,
+      "intersection_mm3": 0.0,
+      "v2_intersection_mm3": 0.0,
+      "exported_v3_intersection_mm3": 0.0
+    }
+  ],
+  "minimum_factory_hole_web_bound_mm": 2.1409167916691976,
+  "reference_geometry": "independent analytic reconstruction; face and ear outlines simplified"
+}

@@ -1,0 +1,131 @@
+{
+  "front_v3": {
+    "watertight": true,
+    "connected_solids": 1,
+    "bounds_mm": [
+      [
+        -3.0,
+        -3.0,
+        0.0
+      ],
+      [
+        88.0,
+        53.0,
+        7.9
+      ]
+    ]
+  },
+  "base_v4": {
+    "watertight": true,
+    "connected_solids": 1,
+    "bounds_mm": [
+      [
+        -3.0,
+        -3.0,
+        -25.3
+      ],
+      [
+        88.0,
+        53.0,
+        4.300000000000001
+      ]
+    ]
+  },
+  "face_glass_clearance_intersection_mm3": 0.0,
+  "face_pcb_intersection_mm3": 0.0,
+  "tray_pcb_intersection_mm3": 4.883041841129493e-16,
+  "tray_glass_intersection_mm3": 0.0,
+  "tray_header_intersection_mm3": 0.0,
+  "tray_white_connector_intersection_mm3": 0.0,
+  "face_tray_intersection_mm3": 4.7101211819722266e-14,
+  "pcb_screw_and_nut_envelopes_clear": true,
+  "confirmed_standoffs_match_v2_mesh": true,
+  "viewing_opening_mm": [
+    60,
+    46
+  ],
+  "pcb_hole_centers_legacy_mm": [
+    [
+      6.5,
+      2.5
+    ],
+    [
+      82.5,
+      2.5
+    ],
+    [
+      6.5,
+      46.5
+    ],
+    [
+      82.5,
+      46.5
+    ]
+  ],
+  "pcb_hole_diameter_mm": 3.4,
+  "glass_axial_clearance_mm": 0.2999999999999998,
+  "rear_clearance_mm": 20.5,
+  "head_recess_mm": [
+    6.0,
+    3.2
+  ],
+  "total_dimensions_mm": [
+    91,
+    56,
+    33.2
+  ],
+  "screen_offset_right_mm": 20.0,
+  "left_edge_inset_from_insert_face_mm": 0.5,
+  "right_overhang_from_insert_face_mm": 39.5,
+  "insert_contact_overlap_mm3": 9.154967365795907e-13,
+  "horizontal_alignment_settings": [
+    {
+      "offset_right_mm": 0,
+      "rear_port_clear": true,
+      "insert_intersection_mm3": 5.461144232145332e-13,
+      "left_overhang_mm": 19.5
+    },
+    {
+      "offset_right_mm": 5,
+      "rear_port_clear": true,
+      "insert_intersection_mm3": 3.160173945443434e-13,
+      "left_overhang_mm": 14.5
+    },
+    {
+      "offset_right_mm": 10,
+      "rear_port_clear": true,
+      "insert_intersection_mm3": 5.673161593278131e-13,
+      "left_overhang_mm": 9.5
+    },
+    {
+      "offset_right_mm": 15,
+      "rear_port_clear": true,
+      "insert_intersection_mm3": 1.1391686205453055e-12,
+      "left_overhang_mm": 4.5
+    },
+    {
+      "offset_right_mm": 20,
+      "rear_port_clear": true,
+      "insert_intersection_mm3": 9.154967365795907e-13,
+      "left_overhang_mm": 0
+    }
+  ],
+  "connector_passage_clear_at_all_positions": true,
+  "connector_model": "Deutsch DTM04-4P",
+  "user_supplied_connector_dimensions_mm": [
+    43.7,
+    19.6,
+    19.2
+  ],
+  "connector_clearance_profile_mm": [
+    22,
+    22
+  ],
+  "rear_slot_mm": [
+    42,
+    22
+  ],
+  "pass_connector_before_installing_pcb": true,
+  "insert_sha256": "1bcc6d361ebbbf74a113402157d3f54738202a361b9fa3a27b79d4dff7a60794",
+  "full_enclosure_physically_verified": false
+}

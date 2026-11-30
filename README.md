@@ -20,6 +20,11 @@ The [dual-gauge enclosure](hardware/dual-gauge-enclosure/README.md) fits the two
 assembly for both Dual Gauge CAN and Dual Gauge with Buttons. Its guide covers
 printable STLs, print orientation, fasteners, and fit checks.
 
+The [CR-V touchscreen enclosure](hardware/crv-tft-enclosure/README.md) and
+[AMPS clock replacement insert](hardware/crv-clock-insert/README.md) provide the
+2.8-inch display housing, adjustable mounting, rear connector passage, and
+print and assembly instructions.
+
 ## Build and upload
 
 1. Install [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html)

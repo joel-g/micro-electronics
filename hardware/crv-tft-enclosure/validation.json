@@ -1,0 +1,66 @@
+{
+  "tray": {
+    "watertight": true,
+    "connected_solids": 1,
+    "bounds_mm": [
+      [
+        -10.48073891,
+        -10.5,
+        0.0
+      ],
+      [
+        95.48073891,
+        60.48073891,
+        29.0
+      ]
+    ]
+  },
+  "bezel": {
+    "watertight": true,
+    "connected_solids": 1,
+    "bounds_mm": [
+      [
+        -10.48073891,
+        -10.5,
+        29.0
+      ],
+      [
+        95.48073891,
+        60.48073891,
+        31.4
+      ]
+    ]
+  },
+  "tray_pcb_intersection_mm3": 7.019507987666943e-14,
+  "tray_glass_intersection_mm3": 0.0,
+  "tray_header_intersection_mm3": 0.0,
+  "tray_white_connector_intersection_mm3": 0.0,
+  "bezel_glass_intersection_mm3": 0.0,
+  "tray_bezel_intersection_mm3": 1.2302952822648125e-13,
+  "rear_clearance_mm": 20.5,
+  "glass_to_bezel_axial_gap_mm": 0.6,
+  "pcb_hole_centers_mm": [
+    [
+      6.5,
+      2.5
+    ],
+    [
+      82.5,
+      2.5
+    ],
+    [
+      6.5,
+      46.5
+    ],
+    [
+      82.5,
+      46.5
+    ]
+  ],
+  "mount_pitch_mm": [
+    38,
+    24
+  ],
+  "physical_fit_verified": false,
+  "insert_sha256": "508d31ed0de4e8a019a622821eca7ac74b0e78ff211e5afe6f730d425039288d"
+}

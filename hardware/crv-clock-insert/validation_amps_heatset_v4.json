@@ -1,0 +1,21 @@
+{
+  "watertight": true,
+  "positive_volume": true,
+  "connected_solids": 1,
+  "amps_pattern_mm": [
+    38,
+    30
+  ],
+  "heat_set_insert_mm": {
+    "outside_diameter": 5,
+    "length": 4
+  },
+  "pilot_diameter_mm": 4.6,
+  "pilot_size_provisional": true,
+  "pocket_depth_mm": 5.2,
+  "closed_floor_minimum_mm": 1.8,
+  "screw_penetration_mm": 4.7,
+  "bottom_clearance_mm": 0.5,
+  "physical_fit_verified": false,
+  "installed_insert_retention_verified": false
+}

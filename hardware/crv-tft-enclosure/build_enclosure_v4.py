@@ -21,7 +21,7 @@ from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 ROOT = Path(__file__).resolve().parent
 INSERT = ROOT.parent / 'crv-clock-insert'
 FIT = json.loads((ROOT / 'face_fit_v2_validation.json').read_text())
-MOUNT = json.loads((INSERT / 'parameters_amps_v3.json').read_text())
+MOUNT = json.loads((INSERT / 'parameters_amps_heatset_v4.json').read_text())
 P = json.loads((ROOT / 'parameters_v4.json').read_text())
 HOLES = FIT['hole_centers_legacy_coordinates_mm']
 STANDOFF = FIT['standoff_height_mm']
@@ -159,7 +159,7 @@ for name, solid in [('front_v3', face), ('base_v4', tray)]:
     model.export(ROOT / f'{name}_vehicle.stl')
     loaded = trimesh.load(ROOT / f'{name}_vehicle.stl')
     assert loaded.is_watertight and loaded.is_volume
-insert_mesh = trimesh.load(INSERT / 'dash_insert_amps_v3_assembly.stl')
+insert_mesh = trimesh.load(INSERT / 'dash_insert_amps_heatset_v4_assembly.stl')
 insert = Manifold(Mesh64(insert_mesh.vertices, np.asarray(insert_mesh.faces, dtype=np.uint64)))
 tray_vehicle = tray.transform(transform[:3].tolist())
 insert_overlap = abs((tray_vehicle ^ insert).volume())
@@ -201,7 +201,7 @@ report['user_supplied_connector_dimensions_mm'] = [P['connector_length'], P['con
 report['connector_clearance_profile_mm'] = [22,22]
 report['rear_slot_mm'] = [P['cable_width'],P['cable_height']]
 report['pass_connector_before_installing_pcb'] = True
-report['insert_sha256'] = hashlib.sha256((INSERT / 'dash_insert_amps_v3_assembly.stl').read_bytes()).hexdigest()
+report['insert_sha256'] = hashlib.sha256((INSERT / 'dash_insert_amps_heatset_v4_assembly.stl').read_bytes()).hexdigest()
 report['full_enclosure_physically_verified'] = False
 (ROOT / 'validation_v4.json').write_text(json.dumps(report, indent=2)+'\n')
 

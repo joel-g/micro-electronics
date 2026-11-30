@@ -1,10 +1,10 @@
 # CR-V 2.8-inch TFT enclosure, base revision 4
 
-**Physical fit issue reported November 30, 2026.** The user reports that bolts at two of the four AMPS positions interfere with the factory mounting tabs, making the AMPS v2 insert unusable in the attempted assembly. Insert revision 3 corrects one reproduced tab/shaft collision and checks all four 30 mm shaft paths. The second reported obstruction and physical head/driver access still need confirmation. Earlier modeled-clearance results do not establish assembly clearance for the reported setup.
+**Earlier physical fit issue reported November 30, 2026.** The user reports that bolts at two of the four AMPS positions interfere with the factory mounting tabs, making the AMPS v2 insert unusable in the attempted assembly. Insert revision 3 corrects one reproduced tab/shaft collision and checks all four 30 mm shaft paths. The second reported obstruction and physical head/driver access still need confirmation. The current heat-set revision uses front-installed threaded inserts and short screws. Its installation fit and retention still require testing.
 
-The full enclosure uses the physically confirmed revision 2 face fit, recessed front screw heads, rear wiring and five horizontal mounting positions. It mates to the corrected AMPS revision 3 clock insert. Overall size is 91 × 56 × 33.2 mm.
+The full enclosure uses the physically confirmed revision 2 face fit, recessed front screw heads, rear wiring and five horizontal mounting positions. It mates to the AMPS heat-set revision 4 clock insert. Overall size is 91 × 56 × 33.2 mm.
 
-Base revision 4 enlarges the rear passage for the user-specified Deutsch DTM04-4P. It mates to front revision 3 and AMPS insert revision 3. Revision 3 was the first complete enclosure following the two face-fit tests. Filenames follow the repository convention of part, revision and orientation.
+Base revision 4 enlarges the rear passage for the user-specified Deutsch DTM04-4P. It mates to front revision 3 and AMPS heat-set insert revision 4. Revision 3 was the first complete enclosure following the two face-fit tests. Filenames follow the repository convention of part, revision and orientation.
 
 ## Current print files
 
@@ -14,11 +14,11 @@ Print one of each in PETG at 100% scale in millimeters.
 | --- | --- | --- |
 | Front bezel | [front_v3_print.stl](front_v3_print.stl) | Visible face on bed, PCB standoffs upward |
 | Rear housing | [base_v4_print.stl](base_v4_print.stl) | Rear exterior on bed, cavity upward |
-| AMPS clock insert | [dash_insert_amps_v3_print.stl](../crv-clock-insert/dash_insert_amps_v3_print.stl) | Front face on bed |
+| AMPS clock insert | [dash_insert_amps_heatset_v4_print.stl](../crv-clock-insert/dash_insert_amps_heatset_v4_print.stl) | Front face on bed |
 
 The face and housing are designed for printing in these orientations. Inspect the small bridges over screw recesses and nut pockets in the slicer. The clock insert retains its offset factory mounting ears, whose support needs should be checked as with the previous insert print. The new insert revision has not been physically fitted. Full-assembly verification remains pending.
 
-The previously printed clock insert uses 38 × 24 mm spacing. This assembly requires the new 38 × 30 mm AMPS insert, which also corrects obstructed rear nut access by adding nut pockets accessible from the center opening.
+The previously printed clock insert uses 38 × 24 mm spacing. This assembly requires the new 38 × 30 mm AMPS insert, with four front-installed M3 threaded inserts.
 
 ## Confirmed screen interface
 
@@ -50,14 +50,14 @@ The harness passage is sized for one Deutsch DTM04-4P receptacle using the dimen
 | Front face, PCB and housing | 4 | M3 × 30 screws with cylindrical heads up to 5.7 mm diameter and 3 mm high |
 | Housing to AMPS insert | 4 | M3 × 8 screws, heads up to 5.7 mm diameter and 3 mm high |
 | Rear housing pockets | 4 | M3 hex nuts, nominally 5.5 mm across flats and 2.4 mm thick |
-| AMPS insert pockets | 4 | Same M3 hex nuts |
+| AMPS insert pockets | 4 | Yaocom M3 heat-set inserts, 5 mm OD × 4 mm long, Yaocom-Nuts-47 |
 | Insert to factory fascia | 2 | Appropriate factory clock mounting screws |
 
-Printed nut pockets are 5.8 mm across flats and 2.7 mm deep. Screw lengths assume the measured 1.5 mm PCB and exclude washers. Verify actual head dimensions and pocket fit. The M3 × 30 screws terminate nominally flush with the housing rear exterior. The M3 × 8 mounting screws engage the insert's internal nuts through its 2.1 mm front skin.
+Rear housing nut pockets are 5.8 mm across flats and 2.7 mm deep. Screw lengths assume the measured 1.5 mm PCB and exclude washers. Verify actual head dimensions and pocket fit. The M3 × 30 screws terminate nominally flush with the housing rear exterior. The M3 × 8 mounting screws enter the flush heat-set inserts by 4.7 mm through the base's 3.3 mm rear wall, with 0.5 mm clearance to the blind pocket floor. The heat-set pilot diameter is provisional pending the fit coupon.
 
 ## Assembly
 
-1. Slide four M3 nuts from the clock insert's open center along the radial channels into the AMPS pockets. Align each nut with its hole.
+1. Verify the heat-set fit using the [insert test strip](../crv-clock-insert/README.md#print-and-fit-the-inserts), then install four inserts flush with the clock insert's front face.
 2. Put four M3 nuts into the rear housing's corner pockets. Temporary tape can retain them while handling the housing.
 3. Select one horizontal offset. Fasten the empty housing to the AMPS insert using its matching four-hole set and four M3 × 8 screws from inside the housing. This requires access before fitting the display.
 4. Feed the DTM04-4P connector lengthwise through the aligned rear passage and insert while the housing is empty. Connect the header and arrange the wires within the cavity.
@@ -71,13 +71,13 @@ Changing the horizontal setting later requires removing the bezel and PCB to rea
 
 The builder checks each print, local assembly and vehicle-coordinate STL after export for watertightness and positive volume. Each printed part is a connected solid. Solid intersection checks cover the PCB, glass, connected header, white connector, housing seam, front screw heads and shafts, and rear nuts. The confirmed standoffs are compared against the actual revision 2 test STL within mesh precision.
 
-All five mounting settings are checked for insert interference, the intended 8 mm mounting screws, driver access through the empty housing, and a 22 × 22 mm connector passage through the housing and insert. The supplied rectangular connector envelope is checked within that clearance profile. These checks do not establish rear bolt-head/driver access for other assembly methods. The insert builder checks the nut insertion paths.
+All five mounting settings are checked for insert interference, the intended 8 mm mounting screws, driver access through the empty housing, and a 22 × 22 mm connector passage through the housing and insert. The supplied rectangular connector envelope is checked within that clearance profile. These checks do not establish rear bolt-head/driver access for other assembly methods. The heat-set insert builder checks the short mounting-screw paths and closed pocket floors.
 
 The enlarged connector opening, full housing, recessed-head fit, nut-pocket fit and rear supports still need physical verification. The DTM passage checks are modeled, with no physical connector test yet. Positions of ordinary rear components beyond the supplied header and white connector footprints are unknown. Inspect their clearance around the four supports during assembly. In-car dash clearance remains unverified.
 
 ## Source and coordinate files
 
-Run `python build_enclosure_v4.py` using the dependencies in `../crv-clock-insert/requirements.txt`. `parameters_v4.json` controls new enclosure choices. The builder reads `face_fit_v2_validation.json` for confirmed interface dimensions and `../crv-clock-insert/parameters_amps_v3.json` for the AMPS mount.
+Run `python build_enclosure_v4.py` using the dependencies in `../crv-clock-insert/requirements.txt`. `parameters_v4.json` controls new enclosure choices. The builder reads `face_fit_v2_validation.json` for confirmed interface dimensions and `../crv-clock-insert/parameters_amps_heatset_v4.json` for the AMPS mount.
 
 `front_v3_assembly.stl` and `base_v4_assembly.stl` files use original PCB measurement coordinates. `front_v3_vehicle.stl` and `base_v4_vehicle.stl` files place the screen in its corrected powered-on orientation, 20 mm rightward, in the clock insert's assembly coordinates. These are CAD duplicates of the print parts.
 

@@ -1,0 +1,34 @@
+{
+  "revision": 8,
+  "historical_v7_files_preserved": [
+    "base_v7_fit_check.stl",
+    "base_v7_preview.png",
+    "base_v7_validation.json",
+    "chassis_v7_face_down_preview.png",
+    "chassis_v7_m2.stl",
+    "chassis_v7_m2_face_down.stl",
+    "cover_v7.stl",
+    "cover_v7_print.stl",
+    "face_mount_fit_check_v7_m2.stl",
+    "interior_chassis_v7.png",
+    "interior_preview_v7.png",
+    "validation_v7_m2.json"
+  ],
+  "unchanged_interior_mount_difference_mm3": {
+    "esp32": 0.0,
+    "compass": 0.0,
+    "gyro": 0.0
+  },
+  "can_and_saddle_vs_raised_v5_difference_mm3": {
+    "can": 0.0,
+    "cable_saddle": 0.0
+  },
+  "cover_vs_v7_difference_mm3": 0.00044388218427618344,
+  "original_face_geometry_preserved": true,
+  "front_additions_confined_to_lower_joint": true,
+  "exported_print_geometry_difference_mm3": {
+    "front_v8_print.stl": 0.0007192939286349045,
+    "floor_v8_print.stl": 0.002520280203355727
+  },
+  "joint_head_recess_matches_proven_screen_recess": true
+}

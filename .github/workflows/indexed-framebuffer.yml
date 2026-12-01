@@ -8,6 +8,7 @@ on:
       - 'attitude-indicator/**'
       - 'compass/**'
       - 'compass-horizon/**'
+      - 'dual-gauge/**'
       - 'dual-gauge-can/**'
       - 'dual-gauge-with-buttons/**'
       - 'touch-screen-can/**'
@@ -23,9 +24,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [attitude-indicator, compass, compass-horizon, dual-gauge-can, dual-gauge-with-buttons, touch-screen-can]
+        project: [attitude-indicator, compass, compass-horizon, dual-gauge, dual-gauge-can, dual-gauge-with-buttons, touch-screen-can]
         environment: [esp32-s3-devkitc-1]
         include:
+          - project: dual-gauge
+            environment: debug
           - project: dual-gauge-can
             environment: listen-only
           - project: touch-screen-can
@@ -36,4 +39,6 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install platformio==6.2.0
+      - if: matrix.project == 'dual-gauge' && matrix.environment == 'esp32-s3-devkitc-1'
+        run: sh dual-gauge/tools/run_native.sh
       - run: pio run -d "${{ matrix.project }}" -e "${{ matrix.environment }}"

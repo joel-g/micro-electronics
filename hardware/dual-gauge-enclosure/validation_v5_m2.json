@@ -1,0 +1,164 @@
+{
+  "revision": 5,
+  "variant": "m2",
+  "units": "mm",
+  "assembled_envelope": [
+    124.0,
+    60.0,
+    55.8
+  ],
+  "clear_floor_to_roof": 50.8,
+  "parts": {
+    "chassis": {
+      "watertight": true,
+      "connected_solids": 1,
+      "triangles": 17574,
+      "volume_mm3": 32434.71,
+      "bounds_mm": [
+        [
+          -59.20000076293945,
+          0.0,
+          0.0
+        ],
+        [
+          59.20000076293945,
+          57.20000076293945,
+          53.0
+        ]
+      ]
+    },
+    "cover": {
+      "watertight": true,
+      "connected_solids": 1,
+      "triangles": 4668,
+      "volume_mm3": 49528.44,
+      "bounds_mm": [
+        [
+          -62.0,
+          0.0,
+          0.0
+        ],
+        [
+          62.0,
+          60.0,
+          55.79999923706055
+        ]
+      ]
+    }
+  },
+  "assembled_intersection_mm3": 0.0,
+  "verified_cover_lift_positions_mm": [
+    0.1,
+    0.3,
+    1,
+    3,
+    5,
+    10,
+    20,
+    40,
+    55.8
+  ],
+  "display_mounts": {
+    "hole_spacing_mm": 18.85,
+    "original_measured_spacing_mm": 18.5,
+    "spacing_adjustment_total_mm": 0.35,
+    "hole_offset_below_screen_center_mm": 20.5,
+    "post_length_mm": 2.3,
+    "down_adjustment_along_face_mm": 0.75,
+    "nominal_glass_gap_mm": 0.3,
+    "guide_radial_clearance_mm": 0.2,
+    "assumption": "Guides and recess sizes physically confirmed; hole centers corrected 0.75 mm down and spacing widened 0.35 mm total",
+    "modeled_envelope_clearances_passed": true
+  },
+  "m2_mounts": {
+    "clearance_diameter_mm": 2.2,
+    "head_recess_diameter_mm": 4.2,
+    "head_recess_depth_mm": 2.1,
+    "plastic_below_head_seat_mm": 2.6999999999999997,
+    "through_bores_and_bearing_surfaces_passed": true
+  },
+  "interior": {
+    "esp32_orientation": "usb_down",
+    "seat_heights_from_exterior_floor_mm": {
+      "esp32": 9.0,
+      "can": 16.0,
+      "compass": 7.5,
+      "gyro": 7.5
+    },
+    "cover_fasteners_xy": [
+      [
+        -56.0,
+        30.0
+      ],
+      [
+        56.0,
+        30.0
+      ],
+      [
+        -25.0,
+        54.0
+      ],
+      [
+        25.0,
+        54.0
+      ]
+    ],
+    "checked_envelopes": {
+      "esp32_pcb": {
+        "chassis_intersection_mm3": -1.0267394573437727e-15
+      },
+      "esp32_connectors": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "usb_socket": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "usb_plug": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "can_pcb": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "can_terminal": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "can_dupont": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "compass_pcb": {
+        "chassis_intersection_mm3": -2.3175905639050143e-15
+      },
+      "compass_connectors": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "gyro_pcb": {
+        "chassis_intersection_mm3": 7.805002033133696e-16
+      },
+      "gyro_connectors": {
+        "chassis_intersection_mm3": 0.0
+      },
+      "can_cable": {
+        "chassis_intersection_mm3": 0.0
+      }
+    },
+    "sensor_seats_coplanar": true,
+    "gyro_hole_spacing_mm": 16.5,
+    "limitations": "Seat heights, PCB thickness, plug/body envelopes, cable size and sensor yaw are provisional; real components and wiring require fit checks."
+  },
+  "face_mount_fit_check": {
+    "watertight": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        118.4000015258789,
+        53.421173095703125,
+        6.599999904632568
+      ]
+    ],
+    "orientation": "Front face down, mounts up"
+  }
+}

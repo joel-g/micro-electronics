@@ -1,0 +1,27 @@
+{
+  "revision": 7,
+  "purpose": "Floor-only fit coupon; final chassis remains one L-shaped part",
+  "watertight": true,
+  "connected_solids": 1,
+  "orientation": "Floor down, mounts up, Z=0",
+  "bounds_mm": [
+    [
+      -59.20000076293945,
+      0.009999997913837433,
+      0.0
+    ],
+    [
+      59.20000076293945,
+      57.20000076293945,
+      11.5
+    ]
+  ],
+  "extents_mm": [
+    118.4000015258789,
+    57.190000765025616,
+    11.5
+  ],
+  "volume_mm3": 18935.18,
+  "shared_geometry": "make_base() is used directly by make_parts()",
+  "component_clearances_passed": true
+}

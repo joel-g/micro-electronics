@@ -1,0 +1,18 @@
+{
+  "cover_files_unchanged": true,
+  "v3_files_preserved": true,
+  "additional_downward_shift_mm": 0.25,
+  "additional_total_spacing_mm": 0.25,
+  "hole_spacing_mm": 18.75,
+  "hole_offset_below_center_mm": 20.5,
+  "variants": {
+    "pilot": {
+      "changed_volume_outside_mount_regions_mm3": 7.947520442235801e-14
+    },
+    "m2": {
+      "changed_volume_outside_mount_regions_mm3": 5.767779960634305e-14
+    }
+  },
+  "guide_segments_identical": true,
+  "recess_bore_and_post_sizes_unchanged": true
+}

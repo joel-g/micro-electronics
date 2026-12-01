@@ -170,21 +170,23 @@ can overwrite generic aliases, so use explicit versioned filenames when sharing.
 | [cover_print.stl](cover_print.stl) | Identical to `cover_v7_print.stl`: compatible cover oriented for printing. |
 | [face_fit_check.stl](face_fit_check.stl) | Identical to `face_mount_fit_check_v7_m2.stl`: a face coupon, **not** the current front with joining tabs. |
 
-### Local design archives
+### Historical design archives
 
-The design workspace keeps the ZIP archives below as a record of earlier
-revisions. This repository provides the printable STLs directly in the
-[revision tables above](#stl-filename-guide).
+The repository includes the ZIP archives below as a record of earlier revisions.
+They retain their original filenames and source/output snapshots. Current printable
+STLs are available directly in the [revision tables above](#stl-filename-guide).
+The old `dual-gauge-with-buttons/enclosure/` contents were verified byte-for-byte
+against the first-pass archive before consolidation; no historical design was lost.
 
 | Archive | Design snapshot |
 | --- | --- |
-| `first-pass-before-display-mounts.zip` | Initial enclosure, cover and bare face trial before screen locating/mounting features. |
-| `revision-2-before-stand-off-adjustment.zip` | First screen guides and mounting pilots, before the 0.50 mm correction. |
-| `revision-3-before-final-hole-spacing.zip` | Revision 3 pilot/M2 alternatives before revision 4 hole corrections. |
-| `revision-4-before-interior-mounts.zip` | Revision 4 screen fit before interior mounts and cover changes. |
-| `revision-5-before-lowered-mounts.zip` | Raised interior mounts and original floor-only fit test. |
-| `revision-6-before-face-down-edge-fix.zip` | Lowered mounts before the projecting floor edge was trimmed. |
-| `revision-7-before-split-chassis.zip` | Final one-piece chassis before the front/floor split. |
+| [first-pass-before-display-mounts.zip](revisions/first-pass-before-display-mounts.zip) | Initial enclosure, cover and bare face trial before screen locating/mounting features. |
+| [revision-2-before-stand-off-adjustment.zip](revisions/revision-2-before-stand-off-adjustment.zip) | First screen guides and mounting pilots, before the 0.50 mm correction. |
+| [revision-3-before-final-hole-spacing.zip](revisions/revision-3-before-final-hole-spacing.zip) | Revision 3 pilot/M2 alternatives before revision 4 hole corrections. |
+| [revision-4-before-interior-mounts.zip](revisions/revision-4-before-interior-mounts.zip) | Revision 4 screen fit before interior mounts and cover changes. |
+| [revision-5-before-lowered-mounts.zip](revisions/revision-5-before-lowered-mounts.zip) | Raised interior mounts and original floor-only fit test. |
+| [revision-6-before-face-down-edge-fix.zip](revisions/revision-6-before-face-down-edge-fix.zip) | Lowered mounts before the projecting floor edge was trimmed. |
+| [revision-7-before-split-chassis.zip](revisions/revision-7-before-split-chassis.zip) | Final one-piece chassis before the front/floor split. |
 
 ## Front-to-floor hardware and assembly
 
@@ -267,8 +269,8 @@ same four fastening locations as revision 5: (−56,30), (56,30), (−25,54), (2
 
 ## Source, previews and validation
 
-The following filenames refer to the design workspace. The public checkout
-contains this guide and the STL exports listed above.
+The public checkout includes the generators, parameters, previews, validation
+reports and historical archives below, alongside the STL exports listed above.
 
 - `parameters_v8.json`: current split design and hardware dimensions.
 - `build_split_enclosure.py`: split geometry, exports, previews and validation.
@@ -290,18 +292,37 @@ attachment and final sensor-axis alignment remain separate physical checks.
 
 ## Regenerate revision 8
 
-With the design source files available, open their directory and install the
-dependencies from `requirements.txt`. Run:
+From this directory, create an isolated Python environment and install the
+recorded dependencies. Run:
 
 ```sh
-python build_split_enclosure.py
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python build_split_enclosure.py
 ```
 
 For a floor-only update:
 
 ```sh
-python build_split_enclosure.py --floor-only
+.venv/bin/python build_split_enclosure.py --floor-only
 ```
 
 The latter validates the assembly but exports only `floor_v8_print.stl` and its
 report. If joint dimensions change, rebuild both parts with the full command.
+
+
+## Source preservation check — November 30, 2026
+
+The generators, parameters, dependency list, previews, validation reports and
+seven historical ZIP archives are now versioned with the printable models.
+The legacy firmware-local enclosure was identical to the first-pass ZIP; its
+12 original files are preserved there and the old location now links here.
+All seven ZIP archives passed integrity checks.
+
+The revision 8 generator was run in an isolated temporary directory using the
+recorded dependencies. All seven generated STL files matched the existing
+published exports **byte-for-byte**, and the generator's geometry validation
+passed. Existing print files were not overwritten or revised. See the
+[machine-readable source verification](source_verification_2026-11-30.json).
+This is a local source-reproduction check, not a new print or physical-fit test;
+the previously documented physical verification limits still apply.

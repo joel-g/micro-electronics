@@ -1,0 +1,89 @@
+{
+  "revision": 4,
+  "variant": "pilot",
+  "units": "mm",
+  "assembled_envelope": [
+    124.0,
+    60.0,
+    55.8
+  ],
+  "clear_floor_to_roof": 50.8,
+  "parts": {
+    "chassis": {
+      "watertight": true,
+      "connected_solids": 1,
+      "triangles": 12796,
+      "volume_mm3": 27826.34,
+      "bounds_mm": [
+        [
+          -59.20000076293945,
+          0.0,
+          0.0
+        ],
+        [
+          59.20000076293945,
+          57.20000076293945,
+          53.0
+        ]
+      ]
+    },
+    "cover": {
+      "watertight": true,
+      "connected_solids": 1,
+      "triangles": 4652,
+      "volume_mm3": 50338.44,
+      "bounds_mm": [
+        [
+          -62.0,
+          0.0,
+          0.0
+        ],
+        [
+          62.0,
+          60.0,
+          55.79999923706055
+        ]
+      ]
+    }
+  },
+  "assembled_intersection_mm3": 0.0,
+  "verified_cover_lift_positions_mm": [
+    0.1,
+    0.3,
+    1,
+    3,
+    5,
+    10,
+    20,
+    40,
+    55.8
+  ],
+  "display_mounts": {
+    "hole_spacing_mm": 18.75,
+    "original_measured_spacing_mm": 18.5,
+    "spacing_adjustment_total_mm": 0.25,
+    "hole_offset_below_screen_center_mm": 20.5,
+    "post_length_mm": 2.3,
+    "down_adjustment_along_face_mm": 0.75,
+    "nominal_glass_gap_mm": 0.3,
+    "guide_radial_clearance_mm": 0.2,
+    "assumption": "Guides and recess sizes physically confirmed; hole centers corrected 0.75 mm down and spacing widened 0.25 mm total",
+    "modeled_envelope_clearances_passed": true
+  },
+  "face_mount_fit_check": {
+    "watertight": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        118.4000015258789,
+        53.421173095703125,
+        6.599999904632568
+      ]
+    ],
+    "orientation": "Front face down, mounts up"
+  }
+}

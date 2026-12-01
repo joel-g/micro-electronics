@@ -8,6 +8,7 @@ Choose a project for its wiring, controls, calibration, and test results.
 | [Touch Screen CAN](touch-screen-can/README.md) | One 2.8-inch touchscreen with two configurable Link Generic Dash gauges and a bench demo mode. | [BOM](touch-screen-can/docs/BOM.md) |
 | [Dual Gauge CAN](dual-gauge-can/README.md) | Two displays with configurable horizon, compass, and engine-data faces for a Link ECU using Generic Dash CAN. | [BOM](dual-gauge-can/docs/BOM.md) |
 | [Dual Gauge with Buttons](dual-gauge-with-buttons/README.md) | Two displays run the horizon and compass together, with independent buttons for display modes, re-centering, and calibration. | [BOM](dual-gauge-with-buttons/docs/BOM.md) |
+| [Original Dual Gauge prototype](dual-gauge/README.md) | Two continuously updating displays for horizon and compass, without buttons or CAN; preserved development prototype. | [BOM](dual-gauge/docs/BOM.md) |
 | [Compass & Horizon](compass-horizon/README.md) | One display switches between the compass and artificial horizon with a button. | [BOM](compass-horizon/docs/BOM.md) |
 | [Standalone compass](compass/README.md) | One GC9A01 display and a QMC5883P magnetometer. | [BOM](compass/docs/BOM.md) |
 | [Attitude indicator](attitude-indicator/README.md) | One GC9A01 display and an MPU-6050 accelerometer/gyroscope. | [BOM](attitude-indicator/docs/BOM.md) |
@@ -62,7 +63,7 @@ round gauges' indexed tiles and provides the RGB565 rectangle writer used by
 both display types. The touchscreen buffers individual reading fields.
 
 The [GitHub Actions workflow](.github/workflows/indexed-framebuffer.yml) builds
-all six firmware projects and the two listen-only CAN configurations. The
+all seven firmware projects, the original dual-gauge debug build, and the two listen-only CAN configurations. The
 project verification sections cover native tests and checks that require
 physical hardware.
 

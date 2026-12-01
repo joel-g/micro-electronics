@@ -1,0 +1,65 @@
+{
+  "checked_on": "2026-11-30",
+  "purpose": "Verify newly tracked revision-8 source without changing published meshes",
+  "generator_exit_code": 0,
+  "geometry_checks_passed": true,
+  "physical_fit_tested": false,
+  "meshes": [
+    {
+      "file": "cover_v8_print.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "floor_v8_assembly.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "floor_v8_print.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "front_v8_assembly.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "front_v8_print.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "joint_floor_v8_test.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    },
+    {
+      "file": "joint_front_v8_test.stl",
+      "watertight": true,
+      "positive_volume": true,
+      "bounds_match": true,
+      "volume_delta_mm3": 0.0,
+      "byte_identical": true
+    }
+  ]
+}

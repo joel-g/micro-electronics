@@ -47,6 +47,11 @@ and uses its own touch controls, layout, and persisted settings.
 
 ## Verification
 
+The [original Dual Gauge prototype](dual-gauge/README.md) is also preserved in
+the repository as `0.1.0-dev`. It has no release tag; its dated hardware evidence
+and current source checks are in its [verification record](dual-gauge/docs/verification.md).
+It predates the button and CAN projects and is not a replacement for those releases.
+
 The PlatformIO builds and native tests were checked locally. Eight rendered
 round-gauge preview images matched the pre-refactor output byte for byte. The
 patch releases have yet to be flashed and verified on physical devices.

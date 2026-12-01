@@ -1,0 +1,28 @@
+{
+  "front_difference_mm3": 0.0,
+  "esp32_mount_difference_mm3": 0.0,
+  "cover_difference_mm3": 0.0,
+  "base_and_face_vs_full_chassis_difference_mm3": 0.0,
+  "revision": 6,
+  "historical_v5_files_preserved": [
+    "base_v5_fit_check.stl",
+    "base_v5_preview.png",
+    "base_v5_validation.json",
+    "chassis_v5_m2.stl",
+    "cover_v5.stl",
+    "cover_v5_print.stl",
+    "face_mount_fit_check_v5_m2.stl",
+    "interior_chassis_v5.png",
+    "interior_preview_v5.png",
+    "validation_v5_m2.json"
+  ],
+  "under_pcb_clearance_mm": {
+    "can": 1.5,
+    "compass": 1.5,
+    "gyro": 1.5
+  },
+  "esp32_clearance_above_inner_floor_mm": 6.5,
+  "can_x_change_mm": -3.0,
+  "cable_saddle_height_change_mm": -12.0,
+  "gyro_blind_pilot_depth_mm": 2.5
+}

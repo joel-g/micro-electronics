@@ -17,7 +17,7 @@ for the same CAN reception, decoding, and engine-reading logic as
 
 | Module pin | ESP32 or vehicle connection |
 | --- | --- |
-| TFT VCC | USB-powered board 5V, with TFT J1 open. Verify the board's 5V rail first. |
+| TFT VCC | ESP32 board 5V rail, with TFT J1 open, for either power option below. Verify the board's 5V rail first. |
 | TFT GND | GND |
 | TFT CS | GPIO10 |
 | TFT RESET | GPIO12 |
@@ -38,11 +38,47 @@ See the [vehicle connection notes](../dual-gauge-can/docs/vehicle-connection.md)
 for termination and vehicle power. This pinout assumes a transceiver with TXD
 and RXD logic pins.
 
+### Power options
+
+Power the ESP32 through its **USB-C connector** using either a suitable regulated
+5 V USB supply or the optional [Pololu D36V28F5, item 3782](https://www.pololu.com/product/3782).
+The display and CAN connections above remain the same for either option.
+The external regulator is optional; users choosing USB-C power from an existing
+supply can omit it and its vehicle-input wiring.
+
+For the optional vehicle-powered arrangement:
+
+| From | To |
+| --- | --- |
+| Fused, ignition-switched vehicle +12 V | D36V28F5 VIN |
+| Vehicle ground | D36V28F5 input GND |
+| D36V28F5 VOUT (regulated 5 V) | ESP32 USB-C VBUS through a suitable USB-C power lead |
+| D36V28F5 output GND | ESP32 USB-C ground through the same lead |
+| D36V28F5 EN | Leave unconnected; regulator is enabled by default |
+| D36V28F5 PG | Leave unconnected; optional power-good output is unused |
+
+Use the regulator's printed pin labels, and verify its output is 5 V before
+connecting the ESP32. Retain the common ESP32/transceiver/ECU ground reference.
+Do not connect vehicle 12 V to the ESP32, TFT, or CAN transceiver, or connect the
+regulator's 5 V output to a 3V3 pin. Use one power source at a time; disconnect
+the regulator's USB-C lead before connecting a computer for upload or diagnostics.
+
+Pololu specifies a 5.3–50 V input range and a typical maximum output current of
+3.2 A, dependent on input voltage and cooling. This rating alone does not qualify
+the complete assembly for vehicle transients. The owner identified this regulator
+as the model used with the 2.8-inch screen; the original hookup, fuse/wire
+specifications, enclosed thermal performance, and vehicle transient protection
+have not been recorded or independently verified. The table documents the
+USB-C-fed arrangement for reproduction.
+
 ### Wiring diagram
 
 ```mermaid
 flowchart LR
-    usb["USB power for bench testing"] --> esp["ESP32-S3 SuperMini"]
+    usb["Regulated 5V USB supply"] --> choice["Choose one power source"]
+    vehicle["Fused switched vehicle +12V"] -->|"VIN"| regulator["Optional Pololu D36V28F5"]
+    regulator -->|"VOUT: 5V USB power lead"| choice
+    choice -->|"USB-C power input"| esp["ESP32-S3 SuperMini"]
     esp -->|"5V → VCC, J1 open"| screen["ILI9341 TFT"]
     esp -->|"3V3 → LED"| screen
     esp -->|"GPIO10 → CS, GPIO11 → DC, GPIO12 → RESET"| screen
@@ -56,6 +92,8 @@ flowchart LR
     screen --- ground
     can --- ground
     ecu --- ground
+    vehicle --- ground
+    regulator --- ground
 ```
 
 ## Build and use

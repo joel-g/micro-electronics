@@ -11,11 +11,27 @@
     "length": 4
   },
   "pilot_diameter_mm": 4.6,
-  "pilot_size_provisional": true,
+  "pilot_size_provisional": false,
   "pocket_depth_mm": 5.2,
   "closed_floor_minimum_mm": 1.8,
   "screw_penetration_mm": 4.7,
   "bottom_clearance_mm": 0.5,
-  "physical_fit_verified": false,
-  "installed_insert_retention_verified": false
+  "physical_fit_verified": true,
+  "installed_insert_retention_verified": false,
+  "heat_set_installation_fit_verified": true,
+  "in_vehicle_mount_fit_verified": true,
+  "physical_validation": {
+    "date": "2026-12-05",
+    "source": "user report",
+    "revision": "amps_heatset_v4",
+    "report": "The threaded inserts worked perfectly and it mounts perfectly in the car.",
+    "scope": [
+      "heat-set insert fit",
+      "clock insert in-car mounting fit"
+    ],
+    "not_verified": [
+      "quantified insert retention strength",
+      "long-term durability"
+    ]
+  }
 }

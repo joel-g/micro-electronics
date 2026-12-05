@@ -1,10 +1,10 @@
 # RD1 clock insert, AMPS heat-set revision 4
 
-The current insert uses four front-installed M3 heat-set inserts on the 38 × 30 mm AMPS pattern. The user identified Yaocom-Nuts-47 / ASIN B0DG59PW2R and confirmed 5 mm outside diameter and 4 mm length. Manufacturer installation-hole guidance is unknown. The model uses a provisional 4.6 mm pilot diameter.
+The current insert uses four front-installed M3 heat-set inserts on the 38 × 30 mm AMPS pattern. The user identified Yaocom-Nuts-47 / ASIN B0DG59PW2R and confirmed 5 mm outside diameter and 4 mm length. Manufacturer installation-hole guidance is unknown. The model uses a 4.6 mm pilot diameter, now confirmed by the user’s successful insert fit.
 
 ## Print and fit the inserts
 
-Start with [heatset_fit_check_v4_print.stl](heatset_fit_check_v4_print.stl), one PETG strip, flat as supplied. Its three pockets are 4.4, 4.5 and 4.6 mm diameter in increasing order along the strip's X axis. Use the slicer's X axis to identify them. All use the modeled 5.2 mm depth and 7.2 mm boss diameter. Print with the same settings intended for the full insert, then assess flush seating, plastic distortion and retention with the actual inserts. The full insert currently uses the 4.6 mm candidate. Report which candidate fits before relying on this provisional diameter.
+For a different printer, material or insert batch, use [heatset_fit_check_v4_print.stl](heatset_fit_check_v4_print.stl), one PETG strip, flat as supplied. Its three pockets are 4.4, 4.5 and 4.6 mm diameter in increasing order along the strip's X axis. Use the slicer's X axis to identify them. All use the modeled 5.2 mm depth and 7.2 mm boss diameter. Print with the same settings intended for the full insert, then assess flush seating, plastic distortion and retention with the actual inserts. The full insert uses the 4.6 mm diameter confirmed in the user’s print.
 
 The full part is [dash_insert_amps_heatset_v4_print.stl](dash_insert_amps_heatset_v4_print.stl), one copy, front face down as supplied, 100% scale in millimeters. Inspect supports beneath the factory ears and bridging above the blind pockets. Install the inserts from the front until flush with the mounting face. The bosses are 7 mm deep, with 5.2 mm blind pockets, a short lead-in, and at least 1.8 mm of closed material behind each pocket.
 
@@ -14,7 +14,7 @@ The mating parts are [front revision 3 and base revision 4](../crv-tft-enclosure
 
 Run `python build_insert_amps_heatset_v4.py` with [requirements.txt](requirements.txt). [parameters_amps_heatset_v4.json](parameters_amps_heatset_v4.json) controls the pocket fit. The matching `_assembly.stl` uses the original clock reference coordinates, while `_print.stl` is oriented on the build plate. Earlier fit revisions remain in this directory.
 
-[validation_amps_heatset_v4.json](validation_amps_heatset_v4.json) records watertightness, positive volume, connected-solid checks, modeled short-screw clearance, and closed pocket floors. The coupon export is also checked. The mating enclosure checks the connector passage and mounting at all five alignment settings. Physical heat-set installation, retention, full assembly and in-car fit remain unverified.
+[validation_amps_heatset_v4.json](validation_amps_heatset_v4.json) records watertightness, positive volume, connected-solid checks, modeled short-screw clearance, and closed pocket floors. The coupon export is also checked. The mating enclosure checks the connector passage and mounting at all five alignment settings. On **December 5, 2026**, the user reported that the threaded inserts “worked perfectly” and the clock insert “mounts perfectly in the car.” This confirms physical fit of the M3 inserts (5 mm OD × 4 mm long) and in-car mounting of AMPS heat-set revision 4. Quantified retention strength and long-term durability have not been tested; full TFT enclosure and connector-passage verification are separate. The generator preserves this dated user-reported evidence in the validation report.
 
 This revision replaces the rear-nut attachment with front-installed threaded inserts. The earlier reported rear bolt/tab interference is retained in the historical record below. Long through-bolts are not the fastening method for this revision.
 

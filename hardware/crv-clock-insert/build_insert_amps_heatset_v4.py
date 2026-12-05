@@ -88,10 +88,13 @@ for u in [-19,19]:
         assert abs((floor-actual).volume()) < 1e-6
 report={'watertight':True,'positive_volume':True,'connected_solids':1,
         'amps_pattern_mm':[38,30],'heat_set_insert_mm':{'outside_diameter':5,'length':4},
-        'pilot_diameter_mm':P['insert_pilot_diameter'],'pilot_size_provisional':True,
+        'pilot_diameter_mm':P['insert_pilot_diameter'],'pilot_size_provisional':False,
         'pocket_depth_mm':P['insert_pocket_depth'],'closed_floor_minimum_mm':1.8,
         'screw_penetration_mm':penetration,'bottom_clearance_mm':P['insert_pocket_depth']-penetration,
-        'physical_fit_verified':False,'installed_insert_retention_verified':False}
+        'physical_fit_verified':True,'installed_insert_retention_verified':False,
+        'heat_set_installation_fit_verified':True,'in_vehicle_mount_fit_verified':True,
+        # User-reported fit evidence; retention strength was not measured.
+        'physical_validation':{'date': '2026-12-05', 'source': 'user report', 'revision': 'amps_heatset_v4', 'report': 'The threaded inserts worked perfectly and it mounts perfectly in the car.', 'scope': ['heat-set insert fit', 'clock insert in-car mounting fit'], 'not_verified': ['quantified insert retention strength', 'long-term durability']}}
 # Small pilot-fit strip. Left to right, 4.4, 4.5 and 4.6 mm holes.
 coupon=box(0,36,0,8,0,1.6)
 for x,diameter in [(6,4.4),(18,4.5),(30,4.6)]:

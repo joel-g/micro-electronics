@@ -1,6 +1,6 @@
 # CR-V 2.8-inch TFT enclosure, base revision 4
 
-**Earlier physical fit issue reported November 30, 2026.** The user reports that bolts at two of the four AMPS positions interfere with the factory mounting tabs, making the AMPS v2 insert unusable in the attempted assembly. Insert revision 3 corrects one reproduced tab/shaft collision and checks all four 30 mm shaft paths. The second reported obstruction and physical head/driver access still need confirmation. The current heat-set revision uses front-installed threaded inserts and short screws. Its installation fit and retention still require testing.
+**Earlier physical fit issue reported November 30, 2026.** The user reports that bolts at two of the four AMPS positions interfere with the factory mounting tabs, making the AMPS v2 insert unusable in the attempted assembly. Insert revision 3 corrects one reproduced tab/shaft collision and checks all four 30 mm shaft paths. The second reported obstruction and physical head/driver access still need confirmation. The current heat-set revision uses front-installed threaded inserts and short screws. On **December 5, 2026**, the user confirmed that its threaded inserts worked perfectly and the clock insert mounts perfectly in the car. See the [clock insert validation record](../crv-clock-insert/README.md#files-and-verification).
 
 The full enclosure uses the physically confirmed revision 2 face fit, recessed front screw heads, rear wiring and five horizontal mounting positions. It mates to the AMPS heat-set revision 4 clock insert. Overall size is 91 × 56 × 33.2 mm.
 
@@ -16,9 +16,9 @@ Print one of each in PETG at 100% scale in millimeters.
 | Rear housing | [base_v4_print.stl](base_v4_print.stl) | Rear exterior on bed, cavity upward |
 | AMPS clock insert | [dash_insert_amps_heatset_v4_print.stl](../crv-clock-insert/dash_insert_amps_heatset_v4_print.stl) | Front face on bed |
 
-The face and housing are designed for printing in these orientations. Inspect the small bridges over screw recesses and nut pockets in the slicer. The clock insert retains its offset factory mounting ears, whose support needs should be checked as with the previous insert print. The new insert revision has not been physically fitted. Full-assembly verification remains pending.
+The face and housing are designed for printing in these orientations. Inspect the small bridges over screw recesses and nut pockets in the slicer. The clock insert retains its offset factory mounting ears, whose support needs should be checked as with the previous insert print. The heat-set revision 4 clock insert has user-confirmed insert fit and in-car mounting as of December 5, 2026. Full TFT enclosure verification remains pending.
 
-The previously printed clock insert uses 38 × 24 mm spacing. This assembly requires the new 38 × 30 mm AMPS insert, with four front-installed M3 threaded inserts.
+The original prototype clock insert used 38 × 24 mm spacing. This assembly requires the new 38 × 30 mm AMPS insert, with four front-installed M3 threaded inserts.
 
 ## Confirmed screen interface
 
@@ -53,7 +53,7 @@ The harness passage is sized for one Deutsch DTM04-4P receptacle using the dimen
 | AMPS insert pockets | 4 | Yaocom M3 heat-set inserts, 5 mm OD × 4 mm long, Yaocom-Nuts-47 |
 | Insert to factory fascia | 2 | Appropriate factory clock mounting screws |
 
-Rear housing nut pockets are 5.8 mm across flats and 2.7 mm deep. Screw lengths assume the measured 1.5 mm PCB and exclude washers. Verify actual head dimensions and pocket fit. The M3 × 30 screws terminate nominally flush with the housing rear exterior. The M3 × 8 mounting screws enter the flush heat-set inserts by 4.7 mm through the base's 3.3 mm rear wall, with 0.5 mm clearance to the blind pocket floor. The heat-set pilot diameter is provisional pending the fit coupon.
+Rear housing nut pockets are 5.8 mm across flats and 2.7 mm deep. Screw lengths assume the measured 1.5 mm PCB and exclude washers. Verify actual head dimensions and pocket fit. The M3 × 30 screws terminate nominally flush with the housing rear exterior. The M3 × 8 mounting screws enter the flush heat-set inserts by 4.7 mm through the base's 3.3 mm rear wall, with 0.5 mm clearance to the blind pocket floor. The 4.6 mm heat-set pilot diameter has user-confirmed fit as of December 5, 2026.
 
 ## Assembly
 
@@ -73,7 +73,7 @@ The builder checks each print, local assembly and vehicle-coordinate STL after e
 
 All five mounting settings are checked for insert interference, the intended 8 mm mounting screws, driver access through the empty housing, and a 22 × 22 mm connector passage through the housing and insert. The supplied rectangular connector envelope is checked within that clearance profile. These checks do not establish rear bolt-head/driver access for other assembly methods. The heat-set insert builder checks the short mounting-screw paths and closed pocket floors.
 
-The enlarged connector opening, full housing, recessed-head fit, nut-pocket fit and rear supports still need physical verification. The DTM passage checks are modeled, with no physical connector test yet. Positions of ordinary rear components beyond the supplied header and white connector footprints are unknown. Inspect their clearance around the four supports during assembly. In-car dash clearance remains unverified.
+The enlarged connector opening, full housing, recessed-head fit, nut-pocket fit and rear supports still need physical verification. The DTM passage checks are modeled, with no physical connector test yet. Positions of ordinary rear components beyond the supplied header and white connector footprints are unknown. Inspect their clearance around the four supports during assembly. The clock insert’s in-car mounting fit is user-confirmed as of December 5, 2026; clearance of the full screen housing at each horizontal setting remains unverified.
 
 ## Source and coordinate files
 

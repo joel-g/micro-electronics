@@ -6,9 +6,11 @@ the stereo. It encloses the terminals and routes seven leads out the left
 side. The original metal faceplate doubles as the removable cover, so the
 switches can be serviced from the front with the housing still attached.
 
+![Original Nilight metal faceplate with five round rocker switches and four corner mounting holes](nilight_switch_plate.jpg)
+
 **Print one [base_v2_print.stl](base_v2_print.stl)** at 100% in millimeters,
 rear wall down. **Install flat side up** with the slope against the dash.
-Keep the switch labels upright. The green edge in the drawing is the metal
+Keep the Nilight logo at the top as shown above. The green edge in the drawing is the metal
 faceplate.
 
 ![Installed left side showing the 10 mm exit and sloped lower surface](left_v2.png)

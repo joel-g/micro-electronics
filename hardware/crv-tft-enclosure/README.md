@@ -1,5 +1,7 @@
 # CR-V 2.8-inch TFT enclosure, base revision 4
 
+![2.8-inch TFT enclosure mounted beside the CR-V hazard switch, displaying boost and RPM](tft_installed.jpg)
+
 **Earlier physical fit issue reported November 30, 2026.** The user reports that bolts at two of the four AMPS positions interfere with the factory mounting tabs, making the AMPS v2 insert unusable in the attempted assembly. Insert revision 3 corrects one reproduced tab/shaft collision and checks all four 30 mm shaft paths. The second reported obstruction and physical head/driver access still need confirmation. The current heat-set revision uses front-installed threaded inserts and short screws. On **December 5, 2026**, the user confirmed that its threaded inserts worked perfectly and the clock insert mounts perfectly in the car. See the [clock insert validation record](../crv-clock-insert/README.md#files-and-verification).
 
 The full enclosure uses the physically confirmed revision 2 face fit, recessed front screw heads, rear wiring and five horizontal mounting positions. It mates to the AMPS heat-set revision 4 clock insert. Overall size is 91 × 56 × 33.2 mm.

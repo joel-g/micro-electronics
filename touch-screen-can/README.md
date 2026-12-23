@@ -10,8 +10,11 @@ for the same CAN reception, decoding, and engine-reading logic as
 [instrument settings](include/instrument_config.h). Build from the full repository.
 
 [Bill of materials](docs/BOM.md) · [Wiring diagram](#wiring-diagram) ·
+[CR-V enclosure](../hardware/crv-tft-enclosure/README.md) ·
 [v1.1.0 release notes](docs/release-v1.1.0.md) ·
 [v1.0.0 release notes](docs/release-v1.0.0.md)
+
+<img src="docs/demo_mode.jpg" width="480" alt="Touch Screen CAN on the bench showing simulated intake air and coolant temperatures in demo mode">
 
 ## Wiring
 

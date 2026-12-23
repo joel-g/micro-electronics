@@ -1,5 +1,7 @@
 # RD1 clock insert, AMPS heat-set revision 4
 
+![CR-V clock insert fitted beside the hazard switch, with four brass heat-set inserts visible](clock_insert_installed.jpg)
+
 The current insert uses four front-installed M3 heat-set inserts on the 38 × 30 mm AMPS pattern. The user identified Yaocom-Nuts-47 / ASIN B0DG59PW2R and confirmed 5 mm outside diameter and 4 mm length. Manufacturer installation-hole guidance is unknown. The model uses a 4.6 mm pilot diameter, now confirmed by the user’s successful insert fit.
 
 ## Print and fit the inserts

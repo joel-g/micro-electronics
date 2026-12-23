@@ -27,6 +27,10 @@ The [CR-V touchscreen enclosure](hardware/crv-tft-enclosure/README.md) and
 2.8-inch display housing, adjustable mounting, rear connector passage, and
 print and assembly instructions.
 
+The [Nilight five-switch wedge](hardware/nilight-switch-enclosure/README.md)
+mounts below the CR-V display with the flat side up, a removable metal
+faceplate and a 10 mm left-side wiring exit.
+
 ## Build and upload
 
 1. Install [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html)

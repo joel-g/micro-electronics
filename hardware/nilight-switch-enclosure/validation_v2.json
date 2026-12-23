@@ -1,0 +1,94 @@
+{
+  "plate_forward_tilt_deg": 13.281728760168562,
+  "both_face_angles_deg": 76.71827123983144,
+  "underside_rise_deg": 26.563457520337124,
+  "vertical_face_span": 38.93008738445979,
+  "lower_edge_setback": 9.189575411210521,
+  "plate_front_upper_z": 38.470608613899266,
+  "seat_upper_y": 1.9465043692229893,
+  "rear_height": 12.0,
+  "combined_depth": 65.0,
+  "flat_top_area_mm2": 10151.612796555099,
+  "holes_x_u": [
+    [
+      6.0,
+      6.0
+    ],
+    [
+      159.0,
+      6.0
+    ],
+    [
+      6.0,
+      34.0
+    ],
+    [
+      159.0,
+      34.0
+    ]
+  ],
+  "insert_pilot": 4.6,
+  "insert_depth": 5.2,
+  "entry_diameter": 5.2,
+  "entry_depth": 0.3,
+  "screw_engagement": 4.0,
+  "blind_floor": 1.7999999999999998,
+  "port_clearances": {
+    "top": 1.0,
+    "rear": 7.130000000000003,
+    "underside": 1.0020643659547535,
+    "pads": 20.95912265671064
+  },
+  "installed_side": "left",
+  "exit_y": 49.87,
+  "exit_z": 29.43008738445979,
+  "throat_diameter": 10.0,
+  "chamfer": 0.5,
+  "rear_setback": 15.130000000000003,
+  "v1_fit": "passed per user",
+  "switch_boxes_checked": false,
+  "physical_fit": "pending",
+  "central_depth_by_u": {
+    "5": 10.299761706817623,
+    "10": 31.48141898826738,
+    "15": 52.66307626971712,
+    "20": 57.49661681726354,
+    "25": 50.486697154790704,
+    "30": 29.305039873340952,
+    "35": 8.123382591891199
+  },
+  "base_v2_assembly.stl": {
+    "bounds": [
+      [
+        0.0,
+        1.9465043544769287,
+        0.0
+      ],
+      [
+        165.0,
+        65.0,
+        38.93008804321289
+      ]
+    ],
+    "volume_mm3": 65900.03430014737,
+    "watertight": true,
+    "connected_solids": 1
+  },
+  "base_v2_print.stl": {
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        165.0,
+        38.93008804321289,
+        63.053497314453125
+      ]
+    ],
+    "volume_mm3": 65900.03430006263,
+    "watertight": true,
+    "connected_solids": 1
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "tilt_deg": 13.281728760168562,
+  "both_face_angles_deg": 76.71827123983144,
+  "roof_drop_deg": 26.563457520337124,
+  "vertical_face_span": 38.93008738445979,
+  "face_setback": 9.189575411210521,
+  "plate_front_lower_z": 0.45947877056052605,
+  "seat_lower_y": 1.9465043692229893,
+  "rear_height": 12.0,
+  "combined_depth": 65.0,
+  "flat_area_mm2": 10151.612796555099,
+  "holes_x_u": [
+    [
+      6.0,
+      6.0
+    ],
+    [
+      159.0,
+      6.0
+    ],
+    [
+      6.0,
+      34.0
+    ],
+    [
+      159.0,
+      34.0
+    ]
+  ],
+  "insert_pilot": 4.6,
+  "insert_depth": 5.2,
+  "entry_diameter": 5.2,
+  "entry_depth": 0.3,
+  "screw_engagement": 4.0,
+  "blind_floor": 1.7999999999999998,
+  "port_clearances": {
+    "floor": 2.0,
+    "rear": 14.0,
+    "roof": 1.7325603111556678,
+    "pads": 11.840149193257652
+  },
+  "switch_boxes_checked": false,
+  "physical_fit": "pending",
+  "central_depth_by_u": {
+    "5": 8.123382591891199,
+    "10": 29.305039873340952,
+    "15": 50.486697154790704,
+    "20": 57.49661681726354,
+    "25": 52.66307626971712,
+    "30": 31.48141898826738,
+    "35": 10.299761706817623
+  },
+  "base_v1_assembly.stl": {
+    "bounds": [
+      [
+        0.0,
+        1.9465043544769287,
+        0.0
+      ],
+      [
+        165.0,
+        65.0,
+        38.93008804321289
+      ]
+    ],
+    "volume_mm3": 65812.10595716498,
+    "watertight": true,
+    "connected_solids": 1
+  },
+  "base_v1_print.stl": {
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        165.0,
+        38.93008804321289,
+        63.053497314453125
+      ]
+    ],
+    "volume_mm3": 65812.10593208345,
+    "watertight": true,
+    "connected_solids": 1
+  }
+}

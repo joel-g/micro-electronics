@@ -1,0 +1,43 @@
+{
+  "window_mm": [
+    61.3,
+    47.0
+  ],
+  "glass_overlap_mm": {
+    "left": 1.5,
+    "right": 6.5,
+    "top": 1.5,
+    "bottom": 1.5
+  },
+  "window_center_shift_x_from_v2_mm": -2.5,
+  "glass_gap_mm": 0.4,
+  "pcb_edge_clearance_mm": 0.25,
+  "cavity_mm": [
+    86.5,
+    50.5
+  ],
+  "pcb_translation_limits_checked": true,
+  "usb_clear_width_depth_mm": [
+    11.0,
+    7.85
+  ],
+  "usb_z_mm": [
+    -4.5,
+    3.35
+  ],
+  "tab_side_gap_mm": 0.25,
+  "v2_fastener_geometry_retained": true,
+  "single_solid_watertight_exports": true,
+  "physical_fit_verified": true,
+  "fit_scope": "User confirmed printed v3 enclosure fit with their USB-C cable plugged in.",
+  "front_size_mm": [
+    90.5,
+    54.5,
+    9.14
+  ],
+  "base_size_mm": [
+    90.5,
+    54.5,
+    14.75
+  ]
+}

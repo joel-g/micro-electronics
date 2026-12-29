@@ -1,0 +1,24 @@
+{
+  "print_size_mm": [
+    29.7,
+    107.25,
+    16.0
+  ],
+  "pitch_mm": 56.0,
+  "slot_width_mm": 6.6,
+  "travel_mm": 15.0,
+  "shorter_than_v3_mm": 5.0,
+  "shorter_than_v2_mm": 10.0,
+  "case_bottom_above_axis_mm": [
+    33.0,
+    48.0
+  ],
+  "tip_below_axis_mm": [
+    9.0,
+    24.0
+  ],
+  "end_wall_mm": 5.7,
+  "bezel_to_leg_front_mm": 0,
+  "physical_fit_verified": false,
+  "shaft_clearance_verified": false
+}

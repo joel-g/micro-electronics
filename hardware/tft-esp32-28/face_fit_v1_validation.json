@@ -1,0 +1,40 @@
+{
+  "all_exports_watertight_single_positive_volume": true,
+  "print_size_mm": [
+    92.0,
+    56.0,
+    4.6
+  ],
+  "opening_mm": [
+    70.1,
+    50.8
+  ],
+  "glass_gap_per_side_mm": 0.4,
+  "glass_recess_mm": 0.21,
+  "post_height_mm": 2.6,
+  "post_diameter_mm": 6.2,
+  "bore_diameter_mm": 3.4,
+  "hole_centers_mm": [
+    [
+      4.5,
+      4.25
+    ],
+    [
+      81.5,
+      4.25
+    ],
+    [
+      4.5,
+      45.75
+    ],
+    [
+      81.5,
+      45.75
+    ]
+  ],
+  "clear_m3_paths_and_full_bearing_rings": 4,
+  "mic_open": false,
+  "module_overlap_mm3": 0,
+  "physical_fit_verified": true,
+  "fit_scope": "User confirmed v1 face fit only. Fasteners and cable unverified."
+}

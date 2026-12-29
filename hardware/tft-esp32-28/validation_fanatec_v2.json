@@ -1,0 +1,32 @@
+{
+  "print_size_mm": [
+    29.7,
+    117.25,
+    16.0
+  ],
+  "pitch_mm": 56.0,
+  "slot_width_mm": 6.6,
+  "travel_mm": 20.0,
+  "shorter_by_mm": 20.0,
+  "case_bottom_above_axis_mm": [
+    38.0,
+    58.0
+  ],
+  "tip_below_axis_mm": [
+    9,
+    29.0
+  ],
+  "foot_matches_v1_at_equal_slot_position": true,
+  "bezel_forward_of_mount_mm": 6.0,
+  "bezel_to_leg_front_mm": 0,
+  "inferred_top_above_axis_mm": 31.0,
+  "assumed_bevel_legs_mm": [
+    4.0,
+    4.0
+  ],
+  "nominal_shelf_clearance_mm": [
+    0.0,
+    20.0
+  ],
+  "physical_fit_verified": false
+}

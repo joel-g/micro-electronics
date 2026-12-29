@@ -1,0 +1,31 @@
+{
+  "print_size_mm": [
+    29.7,
+    112.25,
+    16.0
+  ],
+  "pitch_mm": 56.0,
+  "slot_width_mm": 6.6,
+  "travel_mm": 20.0,
+  "shorter_than_v2_mm": 5.0,
+  "shorter_than_v1_mm": 25.0,
+  "case_bottom_above_axis_mm": [
+    33.0,
+    53.0
+  ],
+  "tip_below_axis_mm": [
+    9.0,
+    29.0
+  ],
+  "bezel_to_leg_front_mm": 0,
+  "v2_bend_and_slot_preserved": true,
+  "assumed_top_under_arms_mm": 26.0,
+  "assumed_crown_mm": 31.0,
+  "assumed_bevel_legs_mm": [
+    4.0,
+    4.0
+  ],
+  "minimum_crown_gap_mm": 2.0,
+  "minimum_shelf_gap_mm": 0.0,
+  "physical_fit_verified": false
+}

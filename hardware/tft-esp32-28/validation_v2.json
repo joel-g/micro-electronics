@@ -1,0 +1,65 @@
+{
+  "window_mm": [
+    64.3,
+    47.0
+  ],
+  "mask_xy_mm": [
+    2.5,
+    1.5
+  ],
+  "glass_gap_mm": 0.4,
+  "head_recess_diameter_depth_mm": [
+    6.0,
+    3.2
+  ],
+  "pilot_diameter_depth_mm": [
+    4.6,
+    5.2
+  ],
+  "entry_diameter_depth_mm": [
+    5.2,
+    0.3
+  ],
+  "screw_length_mm": 12,
+  "penetration_mm": 4.5,
+  "tip_clearance_mm": 0.7,
+  "rear_keepout_exceptions_mm": {
+    "diameter": 7.2,
+    "centers": [
+      [
+        4.5,
+        4.25
+      ],
+      [
+        81.5,
+        4.25
+      ],
+      [
+        4.5,
+        45.75
+      ],
+      [
+        81.5,
+        45.75
+      ]
+    ]
+  },
+  "usb_notch_width_z_min_z_max_mm": [
+    18,
+    -6,
+    6.25
+  ],
+  "all_exports_watertight_positive_volume": true,
+  "physical_fit_verified": true,
+  "fit_scope": "User confirmed overall v2 fit. Active area offsets and smaller USB-C opening pending measurement.",
+  "front_size_mm": [
+    92.0,
+    56.0,
+    9.14
+  ],
+  "base_size_mm": [
+    92.0,
+    56.0,
+    14.75
+  ]
+}

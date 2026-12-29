@@ -1,0 +1,58 @@
+{
+  "rear_insert_centers_mm": [
+    [
+      15.0,
+      10.0
+    ],
+    [
+      15.0,
+      40.0
+    ],
+    [
+      71.0,
+      10.0
+    ],
+    [
+      71.0,
+      40.0
+    ]
+  ],
+  "rear_pilot_diameter_depth_mm": [
+    4.6,
+    5.2
+  ],
+  "m3_penetration_mm": 4.5,
+  "rear_floor_mm": 1.8,
+  "mount_pitch_mm": 56.0,
+  "slot_width_mm": 6.6,
+  "travel_mm": 20.0,
+  "case_bottom_above_bolts_mm": [
+    58.0,
+    78.0
+  ],
+  "display_forward_offset_mm": 0,
+  "assumed_top_above_bolts_mm": 30,
+  "reference_holder_pitch_mm": 55.87,
+  "v3_interior_retained": true,
+  "fit_gauge_verified": true,
+  "fit_scope": "User confirmed the gauge and mounted v1 at minimum height. Full travel unverified.",
+  "reported_low_setting_gap_mm": 20,
+  "physical_fit_verified": false,
+  "print_dimensions_mm": {
+    "base_v4": [
+      90.5,
+      54.5,
+      19.75
+    ],
+    "fanatec_arm_v1": [
+      35.7,
+      137.25,
+      16.0
+    ],
+    "fanatec_fit_v1": [
+      72.0,
+      24.0,
+      6.0
+    ]
+  }
+}

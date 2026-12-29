@@ -18,6 +18,11 @@ See [firmware releases](RELEASES.md) for the current versions and tags.
 
 ## Shared hardware
 
+The [2.8-inch TFT with integrated ESP32](hardware/tft-esp32-28/README.md)
+has a reusable module reference, a verified v3 enclosure and an upright
+Fanatec mount with a v4 rear housing and four adjustable arm options.
+It uses a different mounting pattern from the standalone CR-V touchscreen.
+
 The [dual-gauge enclosure](hardware/dual-gauge-enclosure/README.md) fits the two-display
 assembly for both Dual Gauge CAN and Dual Gauge with Buttons. Its guide covers
 printable STLs, print orientation, fasteners, and fit checks.

@@ -6,7 +6,7 @@ build and USB upload instructions.
 
 | Firmware | Version | Git tag |
 | --- | --- | --- |
-| [iRacing Dash](iracing-dash/README.md) | 0.1.0 | Pending |
+| [iRacing Dash](iracing-dash/README.md) | 0.1.0 | `iracing-dash-v0.1.0` |
 | [Attitude Indicator](attitude-indicator/README.md) | 1.0.1 | `attitude-indicator-v1.0.1` |
 | [Standalone Compass](compass/README.md) | 1.0.1 | `compass-v1.0.1` |
 | [Compass & Horizon](compass-horizon/README.md) | 1.1.1 | `compass-horizon-v1.1.1` |

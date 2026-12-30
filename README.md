@@ -5,6 +5,7 @@ Choose a project for its wiring, controls, calibration, and test results.
 
 | Project | Hardware and features | Parts |
 | --- | --- | --- |
+| [iRacing Dash](iracing-dash/README.md) | USB shift lights and gear indicator for the integrated Fanatec display. [SimHub setup](iracing-dash/docs/SIMHUB.md) | [BOM](iracing-dash/docs/BOM.md) |
 | [Round Touch CAN — planned](round-touch-can/README.md) | Compact 1.85-inch integrated round touchscreen CAN engine gauge; hardware and firmware planning only. | [Planned BOM](round-touch-can/docs/BOM.md) |
 | [Touch Screen CAN](touch-screen-can/README.md) | One 2.8-inch touchscreen with two configurable Link Generic Dash gauges and a bench demo mode. | [BOM](touch-screen-can/docs/BOM.md) |
 | [Dual Gauge CAN](dual-gauge-can/README.md) | Two displays with configurable horizon, compass, and engine-data faces for a Link ECU using Generic Dash CAN. | [BOM](dual-gauge-can/docs/BOM.md) |
@@ -73,7 +74,7 @@ round gauges' indexed tiles and provides the RGB565 rectangle writer used by
 both display types. The touchscreen buffers individual reading fields.
 
 The [GitHub Actions workflow](.github/workflows/indexed-framebuffer.yml) builds
-all seven firmware projects, the original dual-gauge debug build, and the two listen-only CAN configurations. The
+all eight firmware projects, the original dual-gauge debug build, and the two listen-only CAN configurations. The
 project verification sections cover native tests and checks that require
 physical hardware.
 

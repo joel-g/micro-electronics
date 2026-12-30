@@ -6,12 +6,25 @@ build and USB upload instructions.
 
 | Firmware | Version | Git tag |
 | --- | --- | --- |
+| [iRacing Dash](iracing-dash/README.md) | 0.1.0 | Pending |
 | [Attitude Indicator](attitude-indicator/README.md) | 1.0.1 | `attitude-indicator-v1.0.1` |
 | [Standalone Compass](compass/README.md) | 1.0.1 | `compass-v1.0.1` |
 | [Compass & Horizon](compass-horizon/README.md) | 1.1.1 | `compass-horizon-v1.1.1` |
 | [Dual Gauge with Buttons](dual-gauge-with-buttons/README.md) | 1.0.1 | `dual-gauge-with-buttons-v1.0.1` |
 | [Dual Gauge CAN](dual-gauge-can/README.md) | 1.1.1 | `dual-gauge-can-v1.1.1` |
 | [Touch Screen CAN](touch-screen-can/README.md) | 1.1.1 | `touch-screen-can-v1.1.1` |
+
+## iRacing Dash
+
+Initial firmware for the integrated Hosyond ESP32-S3 display. The dash
+shows a large antialiased gear below a 16-segment rev bar. The sweep adapts
+to the USB update interval. The shift warning turns the entire bar red as
+soon as a reading reaches the target.
+
+Follow the [build instructions](iracing-dash/README.md#setup) and
+[SimHub guide](iracing-dash/docs/SIMHUB.md). The [verification record](iracing-dash/README.md#verification)
+covers local tests, the USB bench check and a live iRacing session.
+Full-race testing is pending.
 
 ## Attitude Indicator
 

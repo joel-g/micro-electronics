@@ -1,6 +1,65 @@
 # 2.8-inch TFT with integrated ESP32 — upright Fanatec mount
 
-Reuse **front v3 and base v4** with two matching arms. For the lowest setup
+## V5 enclosure fit check
+
+Hardware release `tft-esp32-28-v5.0.0` pairs **front v5 and base v5**.
+Reuse the existing Fanatec arms. The [iRacing Dash firmware](../../iracing-dash/README.md)
+has its own release version.
+
+**Confirmed on hardware.** The user printed the v5 front and base, confirmed
+the dash works and reported perfect alignment on their Fanatec wheelbase.
+
+**USB-C cable fit.** Use the cable supplied with the display or a data cable
+with a slim USB-C plug. Both fit the 11 × 7.85 mm opening. Some bulky plug
+housings prevent the connector from seating fully.
+
+After installing the inserts the user reported that the four internal
+holders were too close together. V5 moves each boss, face post, bore and
+head recess 0.5 mm outward on both axes. Centers are X = 4 and 82 mm,
+Y = 3.75 and 46.25 mm from the PCB upper left. The 56 × 30 mm rear arm
+mounts and the [Fanatec hardware](#fanatec-print-list-and-bom) are unchanged.
+
+**For a different board revision**, check the pitch first. The tested 78 × 42.5 mm pitch differs from
+the original 77 × 41.5 mm [module reference](module_v1.py). The diagonal
+shift of 0.71 mm exceeds the 0.5 mm radial clearance of an M3 screw in
+a 4 mm hole. A board matching the original drawing cannot accept four
+straight M3 screws at the new centers.
+
+| Qty | Part | Print at 100% in mm |
+| --- | --- | --- |
+| 1 | [PCB fit template v5](pcb_fit_v5_print.stl) | Optional for an unfamiliar board. Print flat, 1.6 mm thick. |
+| 1 | [Front v5](front_v5_print.stl) | Visible face down, posts up. Check the bridges over the recesses. |
+| 1 | [Base v5](base_v5_print.stl) | Rear down, cavity up. Inspect the four rear pilot openings. |
+
+1. With the board unpowered, align the template outline with the PCB.
+   Hold it parallel, clear of components. Check that four straight M3
+   screws pass through the 3.2 mm gauge holes and PCB simultaneously
+   without force or tilting. If they bind, check the actual hole centers
+   before printing the pair or installing inserts.
+2. Use front v5 and base v5 together. Dry-fit the PCB on all four supports.
+   Check rear component clearance around the shifted 7.2 mm bosses. Fit
+   the same eight M3 inserts with the electronics removed. Follow the
+   [mount assembly steps](#fit-and-assembly) with the v5 screw details below.
+3. Use four M3 × 12 mm screws with flat undersides and heads up to 5.7 mm
+   diameter and 2.5 mm tall for a recessed fit. The 3.70 mm face skin
+   replaces 4.35 mm. The 6 mm diameter recess is now 2.55 mm deep. The
+   original 3 mm tall heads project 0.45 mm. The seat position keeps
+   4.5 mm screw penetration and 0.7 mm tip clearance.
+4. Verify screen and plug fit. The window, 0.4 mm glass gap and USB-C
+   notch match v3. The thinner bezel sits 0.65 mm behind the front of
+   the short arms. The arm dimensions in the table below refer to v3/v4.
+
+Run `python build_enclosure_v5.py` with the [CAD dependencies](../crv-clock-insert/requirements.txt).
+The [builder](build_enclosure_v5.py) exports [front](front_v5_assembly.stl)
+and [base](base_v5_assembly.stl) in the [module frame](#mechanical-reference)
+using the same print transforms as v3. The [local checks](validation_v5.json)
+cover the tested pattern, legacy interference, screw seats, glass, USB-C,
+rear supports, unchanged rear interface and watertight meshes. The fit result
+applies to the tested board. Its exact PCB revision remains unknown.
+
+## Fanatec arm options for the released enclosure
+
+Use **front v5 and base v5** with two matching arms. The earlier v3 front and v4 base also work as a pair. For the lowest setup
 with shorter tips, print **two [short v4 arms](fanatec_arm_short_v4_print.stl)**. The arms use
 the existing M3 and M6 hardware. Print both on their sides as supplied.
 
@@ -16,7 +75,8 @@ With the bolt at the top stop the tip now reaches 24 mm below its center.
 The bottom stop moves up 5 mm to maintain 5.7 mm of plastic at the end.
 This gives 15 mm of travel. Total length is 107.25 mm, down from 112.25 mm
 on v3 and 117.25 mm on v2. Check the shaft before operating the wheel.
-Neither the shaft clearance nor the v4 arm fit has been physically verified.
+The v5 installation confirms alignment on the tested setup. Shaft clearance
+across the entire adjustment range remains unverified.
 
 ![Slotted tips with bolts aligned at the top stop](preview_fanatec_v4.png)
 
@@ -44,24 +104,24 @@ Tag `tft-esp32-28-v4.0.0` includes the shared module model, enclosure,
 all four arm options and the earlier fit checks. The recommended set for
 low mounting uses the v3 front, v4 base and two short v4 arms. The user
 confirmed the standalone v3 enclosure with USB-C connected and the 56 mm
-mounting gauge. Physical verification of the short v4 arms and shaft
-clearance is pending.
+mounting gauge. At release, the short v4 arms and shaft clearance still
+needed physical verification.
 
 ## Fanatec print list and BOM
+
+Use the matched [v5 parts and front screws](#v5-enclosure-fit-check).
 
 Print at 100% in millimeters. The small test piece is optional for a new wheelbase.
 
 | Qty | Part | Orientation or specification |
 | --- | --- | --- |
 | 1 | [Fanatec fit check v1](fanatec_fit_v1_print.stl) | Flat as supplied. Tests the two accessory holes before committing to the arms. Remove after testing. |
-| 1 | [Front v3](front_v3_print.stl) | Reuse the verified front or print face down |
-| 1 | [Base v4](base_v4_print.stl) | Flat rear down, cavity up. Inspect bridges over the four downward-facing pilot holes. |
-| 2 | [Short v4](fanatec_arm_short_v4_print.stl) | 33–48 mm | Flush with leg fronts, 6 mm forward of the wheelbase face |
-| [Short v3](fanatec_arm_short_v3_print.stl) | 33–53 mm | Flush with leg fronts, 6 mm forward of the wheelbase face |
-| [Short v2](fanatec_arm_short_v2_print.stl) or [original v1](fanatec_arm_v1_print.stl) | On the broad side as supplied. No mirroring. Inspect horizontal bores and slots for sag. |
-| 1 | Integrated ESP32 TFT and USB-C cable | Same [module and cable](#v3-prints-and-parts) as v3 |
+| 1 | [Front v5](front_v5_print.stl) | Visible face down, posts up |
+| 1 | [Base v5](base_v5_print.stl) | Flat rear down, cavity up. Inspect bridges over the four downward-facing pilot holes. |
+| 2 | Matching [Fanatec arms](#fanatec-arm-options-for-the-released-enclosure) | On the broad side as supplied. No mirroring. Inspect horizontal bores and slots for sag. |
+| 1 | Integrated ESP32 TFT and USB-C cable | Use the supplied cable or a slim USB-C data plug. Bulky plugs may not fit. |
 | 8 | Yaocom-Nuts-47 M3 inserts | 5 mm OD × 4 mm. Four inside and four from the rear. |
-| 4 | M3 × 12 mm socket head screws | Front to internal inserts, heads up to Ø5.7 × 3 mm |
+| 4 | M3 × 12 mm socket head screws | Front to internal inserts, heads up to Ø5.7 × 2.5 mm for recessed fit |
 | 4 | M3 × 10 mm socket head screws | Arms to rear inserts through 5.5 mm plates, heads up to Ø5.7 × 3 mm, no washers |
 | 2 each | M6 bolts and flat washers | Washer OD 12–14 mm. Length equals 6 mm leg plus washer thickness plus permissible accessory thread engagement. Confirm blind depth on your base before selecting length. |
 
@@ -78,7 +138,7 @@ Print at 100% in millimeters. The small test piece is optional for a new wheelba
 3. With the case empty, install the four rear inserts flush on the 56 × 30 mm
    pattern. The added 5 mm rear thickness gives 7 mm total material with
    4.6 mm pilots, 5.2 mm depth and 1.8 mm closed floors. Install the four
-   internal inserts and follow the [display assembly steps](#assembly-and-fit-checks).
+   internal inserts and follow the [v5 display assembly steps](#v5-enclosure-fit-check).
 4. Screw both short upper plates to the rear with M3 × 10 screws before
    mounting the dash. Nominal engagement is 4.5 mm with 0.7 mm tip clearance.
    Both long legs point down with the slots facing the driver. Use washers

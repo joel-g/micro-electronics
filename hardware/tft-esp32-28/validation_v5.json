@@ -1,0 +1,43 @@
+{
+  "pitch_mm": [
+    78.0,
+    42.5
+  ],
+  "centers_mm": [
+    [
+      4.0,
+      3.75
+    ],
+    [
+      82.0,
+      3.75
+    ],
+    [
+      4.0,
+      46.25
+    ],
+    [
+      82.0,
+      46.25
+    ]
+  ],
+  "face_thickness_mm": 3.7,
+  "recess_depth_mm": 2.55,
+  "screw_engagement_mm": 4.5,
+  "original_pcb_m3_clear": false,
+  "candidate_pattern_m3_clear": true,
+  "rear_mount_unchanged": true,
+  "physical_fit_verified": true,
+  "fit_scope": "User confirmed v5 operation and alignment on their Fanatec wheelbase.",
+  "usb_c_fit": "Supplied and slim plugs fit. Some bulky plug housings prevent seating.",
+  "front_size_mm": [
+    90.5,
+    54.5,
+    8.49
+  ],
+  "base_size_mm": [
+    90.5,
+    54.5,
+    19.75
+  ]
+}
